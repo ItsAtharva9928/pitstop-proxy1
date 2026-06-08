@@ -1,0 +1,9 @@
+name = "pitstop-proxy1"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# PitStop — Bring Your Own Proxy
+# --------------------------------
+# Deploy with: npx wrangler deploy
+# Or use the "Deploy to Cloudflare" button in the README.
